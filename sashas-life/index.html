@@ -80,8 +80,8 @@ textarea.f{min-height:100px;resize:vertical}
 .rg svg{width:100%;height:100%;transform:rotate(-90deg)}
 .rg b{position:absolute;inset:0;display:grid;place-items:center;font-size:13px;font-weight:600}
 .rg span{font-size:12px;color:var(--mute)}
-.homegrid{display:grid;grid-template-columns:1fr 1.25fr;gap:12px;margin-top:12px;align-items:start}
-.folders{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 12px;padding:6px 4px 2px}
+.homegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;align-items:stretch}.homegrid .card{margin-top:0}
+.folders{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:16px 18px;padding:6px 8px 2px}
 .folder{border:0;background:none;cursor:pointer;padding:0;text-align:center}
 .folder .fd{position:relative;aspect-ratio:1.25;border-radius:6px 12px 12px 12px;background-size:cover;background-position:center;box-shadow:0 8px 16px -10px rgba(120,60,80,.55);margin:10px 0 7px;transition:transform .2s}
 .folder .fd:before{content:"";position:absolute;left:0;top:-9px;width:44%;height:12px;border-radius:7px 9px 0 0;background:inherit;background-size:cover;background-position:left top;filter:brightness(.93)}
@@ -254,7 +254,7 @@ textarea.f{min-height:100px;resize:vertical}
   .hello .q{font-size:15px}.hello .date{font-size:12.5px;margin:4px 0 8px}
   .homegrid,.tgrid{grid-template-columns:1fr}
   .rg .r{width:64px}
-  .folders{gap:14px 10px}
+  .folders{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 10px;padding:6px 4px 2px}
   .folder b{font-size:13px}
   .book{padding-top:28px}
   .tabs{left:6px;right:6px;gap:3px}
@@ -306,11 +306,11 @@ textarea.f{min-height:100px;resize:vertical}
     <div class="date" id="nowTxt"></div>
     <div class="q" id="quote"></div>
   </div>
+  <div class="card" style="margin-top:12px"><div class="folders" id="folders"></div></div>
   <div class="homegrid">
     <div class="card"><div class="ctitle" id="glanceT"></div><div class="rings" id="rings"></div></div>
-    <div class="card"><div class="folders" id="folders"></div></div>
+    <div class="card"><div class="ctitle" id="soonT"></div><div id="soon"></div></div>
   </div>
-  <div class="card" style="margin-top:12px"><div class="ctitle" id="soonT"></div><div id="soon"></div></div>
 </section>
 
 <section class="view" id="v-planner">
